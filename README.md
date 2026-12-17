@@ -1,61 +1,57 @@
-
 # Kabilan M | Full Stack & Python Developer
 
-### B.Tech Information Technology Student | Developer | Freelancer
+### B.Tech Information Technology Student | Aspiring Software Developer | Freelancer
 
-Welcome to my development portfolio! I build responsive websites, web applications and Python-based solutions.
+Welcome to my GitHub portfolio! I build responsive websites, web applications, and Python-based solutions.
 
 ## About Me
 
-- B.Tech IT student
-- Interested in Full Stack Development and Python
-- Passionate about solving real-world problems through technology
-- Always learning and building practical projects
+- B.Tech Information Technology student at St. Joseph's Institute of Technology.
+- Passionate about Full Stack Development and Python.
+- Interested in building real-world software solutions.
+- Open to internships, freelance projects, and collaboration.
 
 ## Technical Skills
 
-### Frontend
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap
-- React.js
+**Frontend**
+- HTML5, CSS3, JavaScript
+- Bootstrap, React.js
 
-### Backend
-- Python
-- Node.js
-- Express.js
+**Backend**
+- Python, Node.js, Express.js
 
-### Database
+**Database**
 - MySQL
-- SQLite
 
-### Tools
-- Git
-- GitHub
+**Tools**
+- Git and GitHub
 - VS Code
 
-## My Services
+## Featured Projects
 
-- Responsive Website Development
-- Business Landing Pages
-- Portfolio Websites
-- Python Automation
-- Data Processing
-- Basic Web Application Development
+### 1. Restaurant Website
+- Responsive restaurant website.
+- Navigation and WhatsApp ordering functionality.
+- Mobile-friendly design.
 
-## Portfolio Projects
+### 2. Smart File Organizer
+- Python automation project.
+- Automatically organizes files into folders based on file extensions.
 
-Explore my project collections:
+## Achievements
 
-- [Full Stack Projects](./fullstack-projects/)
-- [Python Projects](./python-projects/)
+- 1st Prize – Sairam College Hackathon.
+- 2nd Prize – College Hackathon.
+- Contributed to open-source projects on GitHub.
+
+## Education
+
+**B.Tech – Information Technology**  
+St. Joseph's Institute of Technology
 
 ## Contact
 
 - GitHub: https://github.com/kabilansri2008-gif
-
-Available for freelance projects and collaborations.
 
 ---
 
