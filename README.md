@@ -1,3 +1,5 @@
+![Kabilan GitHub Banner](kabilan-github-banner.png)
+
 # Kabilan M | Full Stack & Python Developer
 
 ### B.Tech Information Technology Student | Aspiring Software Developer | Freelancer
