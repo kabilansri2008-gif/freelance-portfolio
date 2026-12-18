@@ -27,14 +27,19 @@ Welcome to my GitHub portfolio! I build responsive websites, web applications, a
 - Git and GitHub
 - VS Code
 
+
 ## Featured Projects
 
 ### 1. Restaurant Website
+[View Project on GitHub](https://github.com/kabilansri2008-gif/restaurant-website)
+
 - Responsive restaurant website.
 - Navigation and WhatsApp ordering functionality.
 - Mobile-friendly design.
 
 ### 2. Smart File Organizer
+[View Project on GitHub](https://github.com/kabilansri2008-gif/smart-file-organizer)
+
 - Python automation project.
 - Automatically organizes files into folders based on file extensions.
 
